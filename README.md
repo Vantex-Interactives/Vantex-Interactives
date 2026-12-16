@@ -1,3 +1,3 @@
-# Vantex-Interactives
+# Vantex-Interactive
 
 https://vantex-interactives.github.io/Vantex-Interactives/
