@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vantex-interactive.netlify.app/sitemap.xml
+Sitemap: https://vantex-interactives.github.io/Vantex-Interactives/sitemap.xml
